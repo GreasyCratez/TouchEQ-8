@@ -100,6 +100,13 @@ clicks while dragging fast were traced to the number of screen updates sent to t
 curve within 0.1 dB), Akai SDK validation (0 errors, 0 warnings), host_sim (20 pass), and an end-to-end test of the
 real library (curve, analyser, band picking, state, host-notification budget in real time). ThreadSanitizer clean.
 
+## Contact
+
+Found a bug? Open an issue here with the plugin version, your MPC model and MPC OS version.
+Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). Announcements:
+[X @GreasyCratez](https://x.com/GreasyCratez) and [Instagram @greasy.wtf](https://instagram.com/greasy.wtf).
+All GreasyCratez plugins: [greasy.wtf/?Cratez](https://greasy.wtf/?Cratez).
+
 ## Credits and license
 
 MIT, see [LICENSE](LICENSE). Filters: A. Simper's published "Linear trap optimised SVF" equations (Cytomic, 2013); no
