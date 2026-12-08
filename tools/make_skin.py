@@ -27,7 +27,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", ".deps", "mpc-plugin-builder-sdk", "tools"))
+sys.path.insert(0, os.path.join(os.environ.get("MPC_SDK") or os.path.join(HERE, "..", "..", ".."), "tools"))
 from gen_ui import (Obj, obj, dump_json, entry, component_definition, action, knob_filmstrip_data,  # noqa: E402
                     button_data, knob_overlay_data, menu_overlay_data, overlay_component)
 
@@ -35,7 +35,7 @@ FONT_SEMI = os.path.join(HERE, "fonts", "BarlowSemiCondensed-SemiBold.ttf")
 FONT_MED = os.path.join(HERE, "fonts", "BarlowSemiCondensed-Medium.ttf")
 
 # ------------------------------------------------------------------------------------------------------------------
-# Parameter layout: a mirror of plugins/TouchEQ8/src/TouchEQ8.cpp (checked against build/params.json below).
+# Parameter layout: a mirror of src/TouchEQ8.cpp (checked against build/params.json below).
 # ------------------------------------------------------------------------------------------------------------------
 P_OUTPUT, P_SCALE, P_MIX, P_EDIT, P_ADAPT, P_ANALYZER = 0, 1, 2, 3, 4, 5
 B0, PER = 6, 5
@@ -101,7 +101,7 @@ def font(path, size):
 
 
 # ------------------------------------------------------------------------------------------------------------------
-# The EQ maths, for the previews (same equations as common/toucheq_engine.h)
+# The EQ maths, for the previews (same equations as src/toucheq_engine.h)
 # ------------------------------------------------------------------------------------------------------------------
 BW8 = [0.50979558, 0.60134489, 0.89997622, 2.56291545]
 FS = 44100.0

@@ -4,7 +4,7 @@
 // columns follow the input. Also checks display texts, that a stray write to a column is corrected, and that every
 // column that moves (and only those) is announced to the host, which is what makes the MPC redraw it, from the
 // plugin's screen thread and never from the audio thread.
-//   g++ -std=c++17 -O2 -I<sdk>/framework -Icommon tests/plugin_e2e.cpp -ldl -o plugin_e2e && ./plugin_e2e <toucheq-8.so>
+//   g++ -std=c++17 -O2 -I<sdk>/framework -Isrc tests/plugin_e2e.cpp -ldl -o plugin_e2e && ./plugin_e2e <toucheq-8.so>
 #include "mpc_vst2_abi.h"
 #include "toucheq_engine.h"
 #include <dlfcn.h>

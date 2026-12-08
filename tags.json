@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "toucheq-8",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": ["eq", "parametric-eq", "analyzer", "mixing", "touch"],
+  "clap": ["audio-effect", "equalizer", "mixing", "stereo"],
+  "vst3": "Fx|EQ"
+}

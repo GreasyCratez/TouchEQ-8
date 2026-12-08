@@ -2,7 +2,7 @@
 //
 // SPDX-License-Identifier: MIT
 //
-// The DSP lives in common/toucheq_engine.h (shared with tests/dsp_test.cpp). This file declares the parameters,
+// The DSP lives in src/toucheq_engine.h (shared with tests/dsp_test.cpp). This file declares the parameters,
 // feeds the engine, and drives the screen.
 //
 // How the graph works on the MPC: plugin skins cannot draw code-generated graphics, so the plugin publishes what
@@ -28,7 +28,7 @@
 //               Band and resets the trigger (the skin has no "set to value" action, only Toggle Switch)
 
 #include "mpc_plugin.h"
-#include "../../../common/toucheq_engine.h"
+#include "toucheq_engine.h"
 
 #include <algorithm>
 #include <atomic>

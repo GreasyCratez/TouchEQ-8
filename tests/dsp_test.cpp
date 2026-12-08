@@ -1,4 +1,4 @@
-// dsp_test.cpp - TouchEQ 8 engine checks. Build: g++ -std=c++17 -O2 -Icommon tests/dsp_test.cpp
+// dsp_test.cpp - TouchEQ 8 engine checks. Build: g++ -std=c++17 -O2 -Isrc tests/dsp_test.cpp
 //
 // What is checked:
 //   * flat settings are bit-transparent; every filter type's measured sine response matches the on-screen curve

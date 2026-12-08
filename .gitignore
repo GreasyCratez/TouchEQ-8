@@ -1,12 +1,18 @@
-# Fetched by build.sh / release.sh at pinned commits
-.deps/
-
-# Build output (build.sh regenerates all of it, including the skin)
+# Build output: python tools/build_all.py regenerates all of it, including the skin and its previews' source
 build/
 dist/
 release/
-plugins/*/build/
-plugins/*/skins/
+skins/
 
+# Companion plugins in subfolders build the same way
+*/build/
+*/skins/
+
+# Python
 __pycache__/
 *.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
