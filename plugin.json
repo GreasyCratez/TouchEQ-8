@@ -1,13 +1,42 @@
 {
   "name": "TouchEQ 8",
   "manufacturer": "GreasyCratez",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "format": "vst2",
   "kind": "effect",
   "uid": "TEq8",
   "numInputs": 2,
   "numOutputs": 2,
   "category": "Effect",
+  "shortName": "TOUCHEQ 8",
+  "knobs": [
+    {
+      "parameter": 14,
+      "label": "Low"
+    },
+    {
+      "parameter": 24,
+      "label": "Mid"
+    },
+    {
+      "parameter": 39,
+      "label": "High"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 23,
+      "label": "Mid Freq"
+    },
+    {
+      "parameter": 25,
+      "label": "Mid Q"
+    },
+    {
+      "parameter": 1,
+      "label": "Scale"
+    }
+  ],
   "file32": "VST/toucheq-8-arm32.so",
   "file64": "VST/toucheq-8-arm64.so",
   "description": "8-band parametric EQ with a touch graph: drag the band points with a finger, four Q-Link knobs per band, live curve and spectrum analyser.",
