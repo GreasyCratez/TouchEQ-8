@@ -14,7 +14,8 @@
 // each column that moves is announced with audioMasterAutomate (the only way to make the screen redraw it).
 // All of that (curve maths, the analyser FFT, the announcements) runs on a separate screen thread: the audio
 // thread only runs the EQ and copies its output into a lock-free tap, so the EQ never waits on screen work. The
-// announcements themselves cost the MPC work, so they are budgeted per tick (publishColumns).
+// announcements themselves cost the MPC work, so they are budgeted per tick (publishColumns). The one exception: after
+// a preset pick the audio thread reports every parameter once, 48 a block (gc_preset_report.h).
 // The band points are the skin's XY pads bound straight to each band's Freq (x) and Gain (y; Q for cut and notch
 // types), so dragging a point edits the real parameters.
 //
@@ -28,6 +29,7 @@
 //               Band and resets the trigger (the skin has no "set to value" action, only Toggle Switch)
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "toucheq_engine.h"
 
 #include <algorithm>
@@ -185,7 +187,7 @@ private:
         i.name = "TouchEQ 8";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('T', 'E', 'q', '8');   // == "uid" in plugin.json
-        i.version = 1000;
+        i.version = 2010;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -404,4 +406,4 @@ private:
     float shown_[teq::kCurveCols + teq::kSpecCols];
 };
 
-MPC_PLUGIN_ENTRY(TouchEQ8)
+GC_PLUGIN_ENTRY(TouchEQ8)

@@ -60,7 +60,9 @@ and up to 288 host notifications went out in one block. 0.1.2 splits the work:
   it only compares numbers.
 
 Checked: `tests/plugin_e2e.cpp` fails if any notification comes from the thread that calls `processReplacing`, and a
-ThreadSanitizer build of the plugin runs that test with no races reported.
+ThreadSanitizer build of the plugin runs that test with no races reported. Since 0.2.1 there is one exception, which
+that test does not trigger: after a preset pick the audio thread reports every parameter once, 48 a block
+(`src/gc_preset_report.h`).
 
 ## Notification budget (0.1.3)
 
