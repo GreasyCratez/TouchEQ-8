@@ -143,6 +143,7 @@ end-to-end test of the real library. Design notes: [docs/DESIGN.md](docs/DESIGN.
 
 ## Changes
 
+* **0.2.2** (2026-12-19): new installer only. It now picks the drive that already holds your plugins, instead of an empty `VST2 Plugins` folder on another drive. The plugin itself (sound, screens, parameters) is the same as 0.2.1.
 * **0.2.1** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.2.0** (2026-12-08): MPC Sample support: a Knob FX mapping (Low, Mid, High; SHIFT: Mid Freq, Mid Q, Scale). Nothing changes on the other MPCs.
 * **0.1.3**: first release.
